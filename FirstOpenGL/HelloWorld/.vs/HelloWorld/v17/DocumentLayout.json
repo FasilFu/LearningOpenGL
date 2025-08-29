@@ -3,26 +3,32 @@
   "WorkspaceRootPath": "E:\\LearningOpenGL\\FirstOpenGL\\HelloWorld\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\LearningOpenGL\\ShaderLoc\\vertex.vs||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\LearningOpenGL\\ShaderLoc\\fragment2.fs||{8A5AA6CF-46E3-4520-A70A-7393D15233E9}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{56AAC1F7-9114-4EF4-B129-54228D506537}|Project1\\Project1.vcxproj|E:\\LearningOpenGL\\FirstOpenGL\\HelloWorld\\Project1\\HelloWorld.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{56AAC1F7-9114-4EF4-B129-54228D506537}|Project1\\Project1.vcxproj|solutionrelative:Project1\\HelloWorld.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\LearningOpenGL\\\u8BFE\u7A0B\u4EE3\u7801\\3.\u52A0\u8F7D\u6A21\u578B\\\u6A21\u578B\u52A0\u8F7D.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\LearningOpenGL\\ShaderLoc\\fragment2.fs||{8A5AA6CF-46E3-4520-A70A-7393D15233E9}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\LearningOpenGL\\ShaderLoc\\geometry.gs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\LearningOpenGL\\ShaderLoc\\vertex.vs||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\LearningOpenGL\\ShaderLoc\\vertex2.vs||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\LearningOpenGL\\ShaderLoc\\fragment.fs||{8A5AA6CF-46E3-4520-A70A-7393D15233E9}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\LearningOpenGL\\\u8BFE\u7A0B\u4EE3\u7801\\4.\u9AD8\u7EA7OpenGL\\4.\u5E27\u7F13\u51B2\\fragment2.fs||{8A5AA6CF-46E3-4520-A70A-7393D15233E9}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56AAC1F7-9114-4EF4-B129-54228D506537}|Project1\\Project1.vcxproj|E:\\LEARNINGOPENGL\\INCLUDE_LIBS\\INCLUDE\\CAMERA.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\LearningOpenGL\\\u8BFE\u7A0B\u4EE3\u7801\\4.\u9AD8\u7EA7OpenGL\\4.\u5E27\u7F13\u51B2\\HelloWorld.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,17 +48,17 @@
         },
         {
           "DockedWidth": 157,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 5,
               "Title": "fragment.fs",
               "DocumentMoniker": "E:\\LearningOpenGL\\ShaderLoc\\fragment.fs",
               "RelativeDocumentMoniker": "..\\..\\ShaderLoc\\fragment.fs",
               "ToolTip": "E:\\LearningOpenGL\\ShaderLoc\\fragment.fs",
               "RelativeToolTip": "..\\..\\ShaderLoc\\fragment.fs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAoAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAAJAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2025-05-02T10:36:23.297Z",
               "IsPinned": true,
@@ -60,7 +66,21 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
+              "Title": "vertex.vs",
+              "DocumentMoniker": "E:\\LearningOpenGL\\ShaderLoc\\vertex.vs",
+              "RelativeDocumentMoniker": "..\\..\\ShaderLoc\\vertex.vs",
+              "ToolTip": "E:\\LearningOpenGL\\ShaderLoc\\vertex.vs",
+              "RelativeToolTip": "..\\..\\ShaderLoc\\vertex.vs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-04-21T11:13:46.414Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "geometry.gs",
               "DocumentMoniker": "E:\\LearningOpenGL\\ShaderLoc\\geometry.gs",
               "RelativeDocumentMoniker": "..\\..\\ShaderLoc\\geometry.gs",
@@ -74,27 +94,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "vertex.vs",
-              "DocumentMoniker": "E:\\LearningOpenGL\\ShaderLoc\\vertex.vs",
-              "RelativeDocumentMoniker": "..\\..\\ShaderLoc\\vertex.vs",
-              "ToolTip": "E:\\LearningOpenGL\\ShaderLoc\\vertex.vs",
-              "RelativeToolTip": "..\\..\\ShaderLoc\\vertex.vs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2025-04-21T11:13:46.414Z",
-              "IsPinned": true,
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
               "Title": "HelloWorld.cpp",
               "DocumentMoniker": "E:\\LearningOpenGL\\FirstOpenGL\\HelloWorld\\Project1\\HelloWorld.cpp",
               "RelativeDocumentMoniker": "Project1\\HelloWorld.cpp",
               "ToolTip": "E:\\LearningOpenGL\\FirstOpenGL\\HelloWorld\\Project1\\HelloWorld.cpp",
               "RelativeToolTip": "Project1\\HelloWorld.cpp",
-              "ViewState": "AQIAAFIAAAAAAAAAAADwv1sAAAAqAAAA",
+              "ViewState": "AQIAAP0AAAAAAAAAAAAAAJMAAAAbAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-04-18T09:58:46.668Z",
               "IsPinned": true,
@@ -106,41 +112,41 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "vertex2.vs",
-              "DocumentMoniker": "E:\\LearningOpenGL\\ShaderLoc\\vertex2.vs",
-              "RelativeDocumentMoniker": "..\\..\\ShaderLoc\\vertex2.vs",
-              "ToolTip": "E:\\LearningOpenGL\\ShaderLoc\\vertex2.vs",
-              "RelativeToolTip": "..\\..\\ShaderLoc\\vertex2.vs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2025-08-25T08:26:44.004Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "fragment2.fs",
               "DocumentMoniker": "E:\\LearningOpenGL\\ShaderLoc\\fragment2.fs",
               "RelativeDocumentMoniker": "..\\..\\ShaderLoc\\fragment2.fs",
               "ToolTip": "E:\\LearningOpenGL\\ShaderLoc\\fragment2.fs",
               "RelativeToolTip": "..\\..\\ShaderLoc\\fragment2.fs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAALAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2025-08-25T08:26:37.384Z",
+              "WhenOpened": "2025-08-29T06:55:18.486Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "\u6A21\u578B\u52A0\u8F7D.cpp",
-              "DocumentMoniker": "E:\\LearningOpenGL\\\u8BFE\u7A0B\u4EE3\u7801\\3.\u52A0\u8F7D\u6A21\u578B\\\u6A21\u578B\u52A0\u8F7D.cpp",
-              "RelativeDocumentMoniker": "..\\..\\\u8BFE\u7A0B\u4EE3\u7801\\3.\u52A0\u8F7D\u6A21\u578B\\\u6A21\u578B\u52A0\u8F7D.cpp",
-              "ToolTip": "E:\\LearningOpenGL\\\u8BFE\u7A0B\u4EE3\u7801\\3.\u52A0\u8F7D\u6A21\u578B\\\u6A21\u578B\u52A0\u8F7D.cpp",
-              "RelativeToolTip": "..\\..\\\u8BFE\u7A0B\u4EE3\u7801\\3.\u52A0\u8F7D\u6A21\u578B\\\u6A21\u578B\u52A0\u8F7D.cpp",
-              "ViewState": "AQIAAEsAAAAAAAAAAADwv0YAAABpAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-08-25T08:25:22.459Z",
+              "DocumentIndex": 4,
+              "Title": "vertex2.vs",
+              "DocumentMoniker": "E:\\LearningOpenGL\\ShaderLoc\\vertex2.vs",
+              "RelativeDocumentMoniker": "..\\..\\ShaderLoc\\vertex2.vs",
+              "ToolTip": "E:\\LearningOpenGL\\ShaderLoc\\vertex2.vs",
+              "RelativeToolTip": "..\\..\\ShaderLoc\\vertex2.vs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-29T06:55:17.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "camera.h",
+              "DocumentMoniker": "E:\\LearningOpenGL\\include_Libs\\include\\camera.h",
+              "RelativeDocumentMoniker": "..\\..\\include_Libs\\include\\camera.h",
+              "ToolTip": "E:\\LearningOpenGL\\include_Libs\\include\\camera.h",
+              "RelativeToolTip": "..\\..\\include_Libs\\include\\camera.h",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAMwBIAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-29T05:07:52.326Z",
               "EditorCaption": ""
             }
           ]
@@ -152,6 +158,74 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "bfa702e0-ac0a-41a6-9099-8545b0194f0b",
+        "Display": 0,
+        "X": 24,
+        "Y": 28,
+        "Width": 730,
+        "Height": 656,
+        "WindowState": 0
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HelloWorld.cpp",
+              "DocumentMoniker": "E:\\LearningOpenGL\\\u8BFE\u7A0B\u4EE3\u7801\\4.\u9AD8\u7EA7OpenGL\\4.\u5E27\u7F13\u51B2\\HelloWorld.cpp",
+              "RelativeDocumentMoniker": "..\\..\\\u8BFE\u7A0B\u4EE3\u7801\\4.\u9AD8\u7EA7OpenGL\\4.\u5E27\u7F13\u51B2\\HelloWorld.cpp",
+              "ToolTip": "E:\\LearningOpenGL\\\u8BFE\u7A0B\u4EE3\u7801\\4.\u9AD8\u7EA7OpenGL\\4.\u5E27\u7F13\u51B2\\HelloWorld.cpp",
+              "RelativeToolTip": "..\\..\\\u8BFE\u7A0B\u4EE3\u7801\\4.\u9AD8\u7EA7OpenGL\\4.\u5E27\u7F13\u51B2\\HelloWorld.cpp",
+              "ViewState": "AQIAAMUAAAAAAAAAAADwv8sAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-29T06:36:16.114Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "b003889e-7453-40ec-9624-421a3df76614",
+        "Display": 0,
+        "X": 410,
+        "Y": 134,
+        "Width": 718,
+        "Height": 676,
+        "WindowState": 0
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "fragment2.fs",
+              "DocumentMoniker": "E:\\LearningOpenGL\\\u8BFE\u7A0B\u4EE3\u7801\\4.\u9AD8\u7EA7OpenGL\\4.\u5E27\u7F13\u51B2\\fragment2.fs",
+              "RelativeDocumentMoniker": "..\\..\\\u8BFE\u7A0B\u4EE3\u7801\\4.\u9AD8\u7EA7OpenGL\\4.\u5E27\u7F13\u51B2\\fragment2.fs",
+              "ToolTip": "E:\\LearningOpenGL\\\u8BFE\u7A0B\u4EE3\u7801\\4.\u9AD8\u7EA7OpenGL\\4.\u5E27\u7F13\u51B2\\fragment2.fs",
+              "RelativeToolTip": "..\\..\\\u8BFE\u7A0B\u4EE3\u7801\\4.\u9AD8\u7EA7OpenGL\\4.\u5E27\u7F13\u51B2\\fragment2.fs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-29T08:47:59.157Z",
+              "EditorCaption": ""
             }
           ]
         }

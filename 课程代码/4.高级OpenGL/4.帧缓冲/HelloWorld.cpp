@@ -230,7 +230,7 @@ int main()
 
         //input
         processInput(window);
-
+        
         //第一处理阶段
         glBindFramebuffer(GL_FRAMEBUFFER, framebuffer);
         glClearColor(0.1f, 0.1f, 0.1f, 1.0f);

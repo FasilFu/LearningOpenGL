@@ -6,13 +6,23 @@ E:\LearningOpenGL\include_Libs\include\mesh.h(63,44): warning C4267: “参数�
   (编译源文件“HelloWorld.cpp”)
   
 C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\filesystem(12): warning STL4038: The contents of <filesystem> are available only with C++17 or later.
-E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(50,56): warning C4244: “参数”: 从“float”转换到“int”，可能丢失数据
-E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(50,43): warning C4244: “参数”: 从“float”转换到“int”，可能丢失数据
-E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(79,28): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
-E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(121,17): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
-E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(122,17): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
-E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(126,19): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
-E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(127,19): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
-E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(128,13): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
-E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(129,13): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(31,13): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(31,47): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(52,56): warning C4244: “参数”: 从“float”转换到“int”，可能丢失数据
+E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(52,43): warning C4244: “参数”: 从“float”转换到“int”，可能丢失数据
+E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(159,80): warning C4244: “参数”: 从“float”转换到“GLsizei”，可能丢失数据
+E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(159,67): warning C4244: “参数”: 从“float”转换到“GLsizei”，可能丢失数据
+E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(168,92): warning C4244: “参数”: 从“float”转换到“GLsizei”，可能丢失数据
+E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(168,79): warning C4244: “参数”: 从“float”转换到“GLsizei”，可能丢失数据
+E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(195,28): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(220,79): warning C4244: “参数”: 从“float”转换到“GLint”，可能丢失数据
+E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(220,66): warning C4244: “参数”: 从“float”转换到“GLint”，可能丢失数据
+E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(220,46): warning C4244: “参数”: 从“float”转换到“GLint”，可能丢失数据
+E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(220,33): warning C4244: “参数”: 从“float”转换到“GLint”，可能丢失数据
+E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(253,17): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(254,17): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(258,19): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(259,19): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(260,13): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+E:\LearningOpenGL\FirstOpenGL\HelloWorld\Project1\HelloWorld.cpp(261,13): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
   Project1.vcxproj -> E:\LearningOpenGL\FirstOpenGL\HelloWorld\x64\Debug\Project1.exe
